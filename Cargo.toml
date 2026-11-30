@@ -20,7 +20,7 @@ thiserror = "2"
 
 # Eventastic postgres dependencies
 async-stream = "0.3.6"
-sqlx = { version = "0.8", features = [
+sqlx = { version = "0.9", features = [
 	"runtime-tokio-rustls",
 	"postgres",
 	"uuid",
